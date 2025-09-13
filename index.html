@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Elite Off Road — Notícias de Moto de Trilha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="logo">Elite <span>Off Road</span></div>
+      <form id="searchForm" class="search" onsubmit="return false;">
+        <input id="searchInput" type="search" placeholder="Buscar notícias sobre trilha...">
+      </form>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="http://127.0.0.1:5500/index.html#">inicio</a></li>
+        <li><a href="https://g1.globo.com/carros/especial-publicitario/honda-crf/noticia/2019/03/28/natureza-diversao-e-adrenalina-motociclistas-contam-por-que-fazer-trilha-fascina-tanto.ghtml">Noticias</a></li>
+        <li><a href="https://www.agendaoffroad.com.br/">Eventos</a></li>
+        <li><a href="https://www.youtube.com/watch?v=diBaUVbVd1A">Vídeos</a></li>
+        <li><a href="https://www.agendaoffroad.com.br/contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="content">
+      <article id="featured" class="featured">
+      </article>
+
+      <div id="articles" class="articles">
+      </div>
+
+      <button id="loadMore" class="load-more">Carregar mais</button>
+    </section>
+
+    <aside class="sidebar">
+      <div class="card">
+        <h3>Últimas</h3>
+        <ul id="latestList"></ul>
+      </div>
+
+      <div class="card">
+        <h3>Tags</h3>
+        <div class="tags">
+          <button class="tag">Trilha</button>
+          <button class="tag">Suspensão</button>
+          <button class="tag">Manutenção</button>
+          <button class="tag">Equipamento</button>
+        </div>
+      </div>
+
+      <div class="card about">
+        <h3>Sobre o Elite Off Road</h3>
+        <p>Portal independente com cobertura de motos de trilha, testes, dicas de manutenção e agenda de provas.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Elite Off Road — Conteúdo relacionado a motos de trilha.</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
